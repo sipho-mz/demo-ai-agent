@@ -1,0 +1,54 @@
+# Environment files and secrets
+.env
+.env.*
+*.env
+!.env.example
+
+# API keys and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging and build output
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+.coverage.*
+
+# Local tools and editors
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local logs, caches, and private data
+logs/
+*.log
+.cache/
+.cache-*
+data/*
+!data/.gitkeep
