@@ -8,7 +8,7 @@ def main() -> None:
         print(error)
         return
 
-    print("Demo AI Agent (type 'exit' to quit)")
+    print("Travel Concierge (type 'exit' to quit)")
     while True:
         try:
             prompt = input("You: ").strip()
@@ -23,6 +23,7 @@ def main() -> None:
             continue
 
         try:
-            print(f"Agent: {agent.generate(prompt)}")
+            print("Researching and refining your itinerary (up to 5 rounds)...")
+            print(f"Concierge: {agent.plan_travel(prompt)}")
         except Exception as error:
             print(f"Error: {error}")

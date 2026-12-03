@@ -5,10 +5,10 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "demo-ai-agent"
 version = "0.1.0"
-description = "A minimal AI agent powered by the Gemini API"
+description = "A demo travel concierge powered by the Gemini API"
 requires-python = ">=3.11"
 dependencies = [
-    "google-genai>=1.0.0",
+    "google-genai>=3.0.0",
     "python-dotenv>=1.0.0",
 ]
 
