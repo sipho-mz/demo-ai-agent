@@ -16,7 +16,7 @@ class GeminiAgent:
                 "GEMINI_API_KEY is not set. Copy .env.example to .env and add your key."
             )
 
-        self.model = model or os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+        self.model = model or os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
         self.client = genai.Client(api_key=api_key)
 
     def generate(self, prompt: str) -> str:
